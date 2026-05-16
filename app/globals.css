@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import "pretendard/dist/web/variable/pretendardvariable.css";
+
+@theme {
+  --color-paper: #f4eddd;
+  --color-card: #f9f4e8;
+  --color-ink: #1b1612;
+  --color-ink-soft: #4a3e33;
+  --color-ink-mute: #806e5a;
+  --color-clay: #8b3a2e;
+  --color-clay-soft: #b85c45;
+  --color-moss: #2d4a3e;
+  --color-rule: #c9b89c;
+
+  --font-sans: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont,
+    "Apple SD Gothic Neo", system-ui, sans-serif;
+  --font-display: var(--font-display-serif), "Noto Serif KR", "Apple SD Gothic Neo", serif;
+  --font-mono: var(--font-mono-jet), "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+html,
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
